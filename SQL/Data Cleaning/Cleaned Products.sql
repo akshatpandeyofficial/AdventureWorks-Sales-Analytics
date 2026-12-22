@@ -26,9 +26,11 @@ desc adv_product;
 
 #Checking Duplicates
 select * 
-from adv_products
-group by ProdutKey, ProductSubcategoryKey, ProductSKU, ProductName, ModelName, ProductDescription, ProductColor, ProductSize, ProductStyle, ProductCost, ProductPrice
-where c
+from adv_product
+group by ProductKey, ProductSubcategoryKey, ProductSKU, ProductName, ModelName, ProductDescription, ProductColor, ProductSize, ProductStyle, ProductCost, ProductPrice
+having count(*)>1;
+
+-- Hence No Duplicate Found
 
 
 
