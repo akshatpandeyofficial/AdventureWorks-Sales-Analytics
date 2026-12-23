@@ -34,4 +34,8 @@ modify Column StockDate DATE;
 
 select * from sales_2020
 group by OrderDate, StockDate, OrderNumber, ProductKey,CustomerKey, TerritoryKey, OrderLineItem,OrderQuantity
+having count(*)>1
+
+
+-- Hence Noone Has duplicate Values 
 
