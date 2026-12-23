@@ -34,8 +34,22 @@ modify Column StockDate DATE;
 
 select * from sales_2020
 group by OrderDate, StockDate, OrderNumber, ProductKey,CustomerKey, TerritoryKey, OrderLineItem,OrderQuantity
-having count(*)>1
+having count(*)>1;
 
 
 -- Hence Noone Has duplicate Values 
 
+#checking Inconsistent Values
+
+select * from sales_2020
+where CustomerKey<=0;
+
+select * from sales_2020
+where OrderQuantity<=0;
+
+select * from sales_2020
+where OrderDate is null
+or StockDate is null
+or StockDate > OrderDate;
+
+-- Hence No Incosistent Values
