@@ -1,4 +1,4 @@
-select * from adv_customer;
+select * from adv_customer; 
 select * from adv_product;
 select * from sales_2020;
 select * from sales_2021;
