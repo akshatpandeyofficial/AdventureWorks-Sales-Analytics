@@ -6,19 +6,71 @@ select * from sales_2022;
 select * from adv_territory;
 select * from adv_returns;
 select * from adv_discounts;
+select * from product_category;
+select * from product_subcategory;
+select * from adv_calendar;
 
 
+# Adding Primary Keys to all
+Alter Table adv_customer
+ADD constraint pk_customer
+primary key (CustomerKey);
+
+desc adv_customer;
+
+Alter table adv_product
+ADD constraint pk_product
+PRIMARY KEY (ProductKey);
+
+desc adv_product;
+
+ALter table product_category
+ADD constraint Pk_ProductCategorykey
+PRIMARY KEY (ProductCategoryKey);
+
+desc product_category;
 
 
+alter table product_subcategory
+add constraint pk_ProductSubcategoryKey
+primary key (ProductSubcategoryKey);
+
+desc product_subcategory;
 
 
+alter table adv_territory
+add constraint pk_Territory
+primary key (SalesTerritoryKey);
+
+desc adv_territory;
+
+alter table adv_calendar
+add constraint pk_calendar
+primary key (Date_Text);
+
+desc adv_Calendar;
+
+ALTER TABLE adv_discounts
+ADD CONSTRAINT pk_discounts
+PRIMARY KEY (`Year`, ProductCategoryKey);
+
+desc adv_discounts;
 
 
+select * from adv_returns;
+
+alter table adv_returns
+add constraint pk_return
+primary key (ReturnDate , TerritoryKey ,  ProductKey);
+
+desc adv_returns;
 
 
+select * from sales_2020;
 
-
-
+alter Table sales_2020
+add constraint pk_Sales_2020
+primary key (OrderNumber,OrderLineItem);
 
 
 
