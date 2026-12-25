@@ -112,7 +112,16 @@ modify column OrderNumber VARCHAR(20);
 desc sales_2022;
 
 
+# Establishing Foreign Keys 
 
+select * from Sales_2020;
+
+alter table sales_2020
+add Constraint fk_2020
+foreign key (CustomerKey)
+references adv_customer(Customerkey);
+
+desc sales_2020;
 
 
 
