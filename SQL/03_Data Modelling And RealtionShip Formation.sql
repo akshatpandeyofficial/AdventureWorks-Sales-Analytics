@@ -73,6 +73,34 @@ add constraint pk_Sales_2020
 primary key (OrderNumber,OrderLineItem);
 
 
+alter table sales_2020
+modify OrderNumber VARCHAR(20) NOT NULL;
+
+desc sales_2020;
+
+
+select * from sales_2021;
+desc sales_2021;
+
+alter table sales_2021
+add constraint pk_2021
+primary key (OrderNumber, OrderLineItem);
+
+alter table sales_2021
+modify Column OrderNumber varchar(20) NOT NULL;
+
+
+select * from sales_2022;
+
+alter table sales_2022
+add constraint pk_2022
+primary key (OrderNumber, OrderLineItem);
+
+alter table sales_2022
+modify column OrderNumber VARCHAR(20);
+
+desc sales_2022;
+
 
 
 
