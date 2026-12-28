@@ -114,6 +114,8 @@ desc sales_2022;
 
 # Establishing Foreign Keys 
 
+-- Sales 2020
+
 select * from Sales_2020;
 
 alter table sales_2020
@@ -123,7 +125,23 @@ references adv_customer(Customerkey);
 
 desc sales_2020;
 
+show keys from sales_2020;
+ 
+ alter table sales_2020
+ add constraint foreignKey_2020
+ Foreign Key (ProductKey)
+ references adv_product(ProductKey);
 
+ alter table sales_2020
+ add constraint foreignTerritoryKey_2020
+ Foreign Key (TerritoryKey)
+ references adv_territory(SalesTerritoryKey);
+ 
+ select * from adv_territory;
+
+-- Sales 2021
+
+Select * from sales_2021;
 
 
 
