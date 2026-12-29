@@ -186,8 +186,15 @@ desc sales_2022;
 select * From adv_returns;
 
 
+Alter table adv_returns
+add constraint fk_ProductReturn
+foreign key (ProductKey)
+references adv_product (ProductKey);
 
-
+Alter table adv_returns
+add constraint fk_TerritoryReturn
+foreign key (TerritoryKey)
+references adv_territory (SalesTerritoryKey);
 
 
 
