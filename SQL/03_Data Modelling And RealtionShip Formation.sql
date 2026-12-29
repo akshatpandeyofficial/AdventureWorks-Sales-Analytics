@@ -222,6 +222,10 @@ references product_category (ProductCategoryKey);
 
 select * from adv_discounts;
 
+alter table adv_discounts
+add constraint fk_productCategory
+foreign key (ProductCategorykey)
+references product_category (ProductCategoryKey);
 
 
 
