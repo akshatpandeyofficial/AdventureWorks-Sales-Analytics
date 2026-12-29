@@ -180,10 +180,10 @@ references adv_territory (SalesTerritoryKey);
 
 desc sales_2022;
 
+-- Returns
 
 
-
-
+select * From adv_returns;
 
 
 
