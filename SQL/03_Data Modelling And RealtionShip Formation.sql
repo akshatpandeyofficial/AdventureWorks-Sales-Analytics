@@ -203,8 +203,24 @@ select * from product_subcategory;
 alter table adv_product
 add constraint fk_ProduductSub
 foreign key (ProductSubcategoryKey)
-references product_subcategory (ProductSubcategoryKey)
+references product_subcategory (ProductSubcategoryKey);
 
+
+show keys from adv_product;
+
+
+-- Product Subcategory
+
+select * from product_subcategory;
+
+alter table product_subcategory
+add constraint fk_Category
+foreign key (ProductCategoryKey)
+references product_category (ProductCategoryKey);
+
+-- Discount
+
+select * from adv_discounts;
 
 
 
