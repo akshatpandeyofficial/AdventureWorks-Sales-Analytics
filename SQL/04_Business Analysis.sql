@@ -1,0 +1,116 @@
+# creating View for All the sales 
+
+Create view All_sales as 
+select * from sales_2020
+UNION ALL
+select * from sales_2021
+UNION ALL
+select * from sales_2022;
+
+select * from All_sales;
+
+
+desc adv_product;
+
+-- Total Revenue 
+
+select round(sum(p.ProductPrice * s.OrderQuantity),2) as Total_revenue 
+from all_sales s 
+join adv_product p
+on s.ProductKey = p.ProductKey;
+
+# Total Revenue - 24914586.82
+
+--
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
