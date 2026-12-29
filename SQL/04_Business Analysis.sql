@@ -21,11 +21,31 @@ on s.ProductKey = p.ProductKey;
 
 # Total Revenue - 24914586.82
 
+
+------------------------------------------
+
 -- Total Quantity Sold
 
 select * from all_sales;
 
 select sum(OrderQuantity) as OrderSold from all_sales;
+# total Quantity Sold - 84174
+
+-------------------------------------------
+
+-- Total Numbers of Orders
+
+select * from all_sales;
+
+select Count(Distinct OrderNumber) as Total_orders
+from all_sales;
+
+#total Orders - 25164
+
+-------------------------------------------
+
+-- Year Wise Revenue 
+
 
 
 
