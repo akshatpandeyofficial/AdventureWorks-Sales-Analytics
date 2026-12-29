@@ -21,7 +21,11 @@ on s.ProductKey = p.ProductKey;
 
 # Total Revenue - 24914586.82
 
---
+-- Total Quantity Sold
+
+select * from all_sales;
+
+select sum(OrderQuantity) as OrderSold from all_sales;
 
 
 
