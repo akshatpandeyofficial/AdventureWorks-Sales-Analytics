@@ -154,7 +154,13 @@ desc sales_2021;
 Alter table sales_2021
 add constraint fk_ProductKey
 foreign key (ProductKey)
-references adv_
+references adv_product (ProductKey);
+
+Alter table sales_2021
+add constraint fk_Territory
+foreign key (TerritoryKey)
+references adv_territory (SalesTerritoryKey)
+
 
 
 
