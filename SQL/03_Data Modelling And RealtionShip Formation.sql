@@ -137,10 +137,10 @@ show keys from sales_2020;
  Foreign Key (TerritoryKey)
  references adv_territory(SalesTerritoryKey);
  
-  alter table sales_2020
- add constraint Fk_Date
- Foreign Key (OrderDate)
- references adv_calendar(Date_text);
+alter table sales_2020
+add constraint Fk_Date
+Foreign Key (OrderDate)
+references adv_calendar(Date_text);
  
  select * from sales_2020;
 
@@ -163,6 +163,11 @@ add constraint fk_Territory
 foreign key (TerritoryKey)
 references adv_territory (SalesTerritoryKey);
 
+alter table sales_2021
+add constraint Fk_Datee
+Foreign Key (OrderDate)
+references adv_calendar(Date_text);
+
 desc sales_2021; 
 
 
@@ -182,6 +187,11 @@ Alter table sales_2022
 add constraint fk_Territory_
 foreign key (TerritoryKey)
 references adv_territory (SalesTerritoryKey);
+
+alter table sales_2022
+add constraint Fk_Dateee
+Foreign Key (OrderDate)
+references adv_calendar(Date_text);
 
 desc sales_2022;
 
