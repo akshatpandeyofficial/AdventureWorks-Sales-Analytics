@@ -148,9 +148,6 @@ add constraint fk_Customerkey
 foreign key (CustomerKey)
 references adv_customer(CustomerKey);
 
-desc sales_2021; 
-
-
 Alter table sales_2021
 add constraint fk_ProductKey
 foreign key (ProductKey)
@@ -159,14 +156,29 @@ references adv_product (ProductKey);
 Alter table sales_2021
 add constraint fk_Territory
 foreign key (TerritoryKey)
-references adv_territory (SalesTerritoryKey)
+references adv_territory (SalesTerritoryKey);
+
+desc sales_2021; 
 
 
+-- Sales 2022
 
+alter table sales_2022
+add constraint fk_Customerkey_
+foreign key (CustomerKey)
+references adv_customer(CustomerKey);
 
+Alter table sales_2022
+add constraint fk_ProductKey_
+foreign key (ProductKey)
+references adv_product (ProductKey);
 
+Alter table sales_2022
+add constraint fk_Territory_
+foreign key (TerritoryKey)
+references adv_territory (SalesTerritoryKey);
 
-
+desc sales_2022;
 
 
 
