@@ -137,7 +137,12 @@ show keys from sales_2020;
  Foreign Key (TerritoryKey)
  references adv_territory(SalesTerritoryKey);
  
- select * from adv_territory;
+  alter table sales_2020
+ add constraint Fk_Date
+ Foreign Key (OrderDate)
+ references adv_calendar(Date_text);
+ 
+ select * from sales_2020;
 
 -- Sales 2021
 
@@ -226,6 +231,8 @@ alter table adv_discounts
 add constraint fk_productCategory
 foreign key (ProductCategorykey)
 references product_category (ProductCategoryKey);
+
+
 
 
 
