@@ -182,9 +182,7 @@ desc sales_2022;
 
 -- Returns
 
-
 select * From adv_returns;
-
 
 Alter table adv_returns
 add constraint fk_ProductReturn
@@ -196,11 +194,16 @@ add constraint fk_TerritoryReturn
 foreign key (TerritoryKey)
 references adv_territory (SalesTerritoryKey);
 
+-- Products
 
+select * from adv_product;
 
+select * from product_subcategory;
 
-
-
+alter table adv_product
+add constraint fk_ProduductSub
+foreign key (ProductSubcategoryKey)
+references product_subcategory (ProductSubcategoryKey)
 
 
 
