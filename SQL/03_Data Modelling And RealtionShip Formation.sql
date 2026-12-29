@@ -143,5 +143,66 @@ show keys from sales_2020;
 
 Select * from sales_2021;
 
+alter table sales_2021
+add constraint fk_Customerkey
+foreign key (CustomerKey)
+references adv_customer(CustomerKey);
+
+desc sales_2021; 
+
+
+Alter table sales_2021
+add constraint fk_ProductKey
+foreign key (ProductKey)
+references adv_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
