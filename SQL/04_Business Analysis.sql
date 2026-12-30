@@ -95,6 +95,21 @@ select * from product_subcategory;
 select * from adv_product;
 
 
+select pc.CategoryName,
+round(sum(s.OrderQuantity * p.ProductPrice),5) as Total_revenue
+from all_sales s
+join adv_product p 
+on s.ProductKey= p.ProductKey
+join product_subcategory ps
+on p.ProductSubcategoryKey = ps.ProductCategoryKey
+join product_category pc
+on pc.ProductCategoryKey = ps.ProductCategoryKey
+group by pc.CategoryName, pc.ProductCategoryKey
+order by Total_revenue Desc;
+
+-------------------------------------------
+
+-- Monthly Revenue trend 
 
 
 
