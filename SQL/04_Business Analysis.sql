@@ -75,7 +75,17 @@ LIMIT 10 ;
 
 -------------------------------------------
 
--- Top 10 Rev
+-- Top 10 Revenue Generating Products
+
+select p.ProductName , round(sum(p.ProductPrice * s.OrderQuantity),2) as Total_Revenue
+from all_sales s 
+join adv_product p 
+on p.ProductKey = s.ProductKey
+Group by p.ProductName
+Order By Total_Revenue Desc
+LIMIT 10;
+
+-------------------------------------------
 
 
 
