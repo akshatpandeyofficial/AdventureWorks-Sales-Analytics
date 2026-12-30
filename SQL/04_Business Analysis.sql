@@ -87,8 +87,25 @@ LIMIT 10;
 
 -------------------------------------------
 
+-- Best Performing Product Categories
 
+select * from product_category;
+select * from all_sales;
+select * from product_subcategory;
+select * from adv_product;
 
+SELECT
+    pc.CategoryName,
+    ROUND(SUM(p.ProductPrice * s.OrderQuantity), 2) AS Total_Revenue
+FROM all_sales s
+JOIN adv_product p
+    ON s.ProductKey = p.ProductKey
+JOIN product_subcategory ps
+    ON p.ProductSubcategoryKey = ps.ProductSubcategoryKey
+JOIN product_category pc
+    ON ps.ProductCategoryKey = pc.ProductCategoryKey
+GROUP BY pc.ProductCategoryKey, pc.CategoryName
+ORDER BY Total_Revenue DESC;
 
 
 
