@@ -242,18 +242,7 @@ add constraint fk_productCategory
 foreign key (ProductCategorykey)
 references product_category (ProductCategoryKey);
 
--- Year Wise Revenue 
 
-select* from all_sales;
-select * from adv_product;
-
-select year(s.OrderDate) as Sales_Year,
-round(sum(p.ProductPrice * s.OrderQuantity),2) as Total_Revenue
-from all_sales s
-join adv_product p
-on s.ProductKey = p.ProductKey
-group by Year(s.OrderDate)
-order by Total_Revenue desc;
 
 
 
