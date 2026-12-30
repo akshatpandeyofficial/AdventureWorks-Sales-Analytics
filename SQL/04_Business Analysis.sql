@@ -57,14 +57,25 @@ on s.ProductKey = p.ProductKey
 group by Year(s.OrderDate)
 order by Total_Revenue desc;
 
+-------------------------------------------
+
+-- Top 10 Best Selling Products
+
+select * from adv_product;
+select * from all_sales;	
 
 
+select p.ProductName, sum(s.OrderQuantity) as Total_Units_Sold
+from all_sales s
+join adv_product p
+on p.ProductKey = s.ProductKey
+group by p.ProductName, s.OrderQuantity
+order by Total_units_Sold desc
+LIMIT 10 ;
 
+-------------------------------------------
 
-
-
-
-
+-- Top 10 Rev
 
 
 
