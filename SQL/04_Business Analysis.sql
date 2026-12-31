@@ -121,6 +121,12 @@ on s.ProductKey = p.ProductKey
 Group by Sales_year, Sales_month
 order by Sales_year, Sales_month desc;
 
+-------------------------------------------
+
+-- Top 10 Customer By Revenue 
+
+select * from adv_customer;
+select * from all_sales;
 
 
 
