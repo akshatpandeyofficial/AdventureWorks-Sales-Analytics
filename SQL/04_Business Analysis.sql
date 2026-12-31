@@ -128,7 +128,7 @@ order by Sales_year, Sales_month desc;
 select * from adv_customer;
 select * from all_sales;
 
-
+	
 
 
 
