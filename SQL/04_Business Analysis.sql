@@ -162,7 +162,7 @@ order by Revenue desc;
 
 -- Average Order Value 
 
-
+select * from all_sales;
 
 
 
