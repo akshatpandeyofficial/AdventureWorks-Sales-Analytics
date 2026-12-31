@@ -141,7 +141,9 @@ group by Customer_Name,c.customerKey
 order by Revenue Desc
 LIMIT 10;
 
+-------------------------------------------
 
+-- Territory wise Revenue 
 
 
 
