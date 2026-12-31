@@ -111,7 +111,15 @@ order by Total_revenue Desc;
 
 -- Monthly Revenue trend 
 
-
+select 
+year(s.OrderDate) as Sales_year,
+month(s.OrderDate) as Sales_month,
+round(sum(s.OrderQuantity * p.ProductPrice),2) as MonthlyRevenue
+from all_sales s
+join adv_product p 
+on s.ProductKey = p.ProductKey
+Group by Sales_year, Sales_month
+order by Sales_year, Sales_month desc;
 
 
 
