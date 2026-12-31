@@ -166,6 +166,8 @@ select * from all_sales;
 
 select round(sum(p.ProductPrice * s.OrderQuantity)/ Count(Distinct s.OrderQuantity),2) as AVG_Order_Value
 from all_sales s
+join adv_product p
+on p.ProductKey = s.ProductKey
 
 
 
