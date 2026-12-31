@@ -145,10 +145,22 @@ LIMIT 10;
 
 -- Territory wise Revenue 
 
+select * from adv_territory;
+select * from all_sales;
 
+select t.SalesTerritoryKey,
+round(sum(p.ProductPrice * s.OrderQuantity),2) as Revenue
+from all_sales s
+join adv_product p
+on s.ProductKey = p.ProductKey
+join adv_territory t
+on t.SalesTerritoryKey = s.TerritoryKey
+group by t.SalesTerritoryKey
+order by Revenue desc;
 
+-------------------------------------------
 
-
+-- Average Order Value 
 
 
 
