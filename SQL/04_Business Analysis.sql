@@ -130,8 +130,16 @@ select * from all_sales;
 
 
 select c.CustomerKey,
-
-
+concat(c.FirstName,'',c.LastName) as Customer_Name,
+round(sum(s.OrderQuantity * p.ProductPrice),2) as Revenue
+from all_sales s
+join adv_customer c
+on c.CustomerKey = s.CustomerKey
+join adv_product p
+on p.ProductKey = s.ProductKey
+group by Customer_Name,c.customerKey
+order by Revenue Desc
+LIMIT 10;
 
 
 
