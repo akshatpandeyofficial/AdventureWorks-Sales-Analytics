@@ -176,8 +176,19 @@ on p.ProductKey = s.ProductKey;
 -- Product Return analysis
 
 select * from adv_returns;
-
+select * from Adv_product;
 select * from all_sales;
+
+select p.ProductName,
+sum(r.ReturnQuantity) as Return_Quantity
+from adv_returns r
+join adv_product p
+on p.ProductKey = r.ProductKey
+group by p.ProductName
+order by Return_Quantity desc
+LIMIT 10;
+
+
 
 
 
